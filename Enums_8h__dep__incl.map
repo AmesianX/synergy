@@ -1,0 +1,37 @@
+<map id="src/lib/common/Enums.h" name="src/lib/common/Enums.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="888,5,1054,30"/>
+<area shape="rect" id="Node000002" href="$Messages_8h.html" title=" " alt="" coords="202,85,354,110"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="871,32,355,90,354,85,873,28"/>
+<area shape="rect" id="Node000010" href="$ClientConnection_8h.html" title=" " alt="" coords="740,85,962,110"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="943,38,870,87,868,82,938,40"/>
+<area shape="rect" id="Node000012" href="$CoreProcess_8h.html" title=" " alt="" coords="992,172,1190,196"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="989,40,1085,172,1080,171,987,45"/>
+<area shape="rect" id="Node000014" href="$StatusBar_8h.html" title=" " alt="" coords="1164,78,1290,117"/>
+<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="1024,32,1168,77,1162,77,1024,38"/>
+<area shape="rect" id="Node000003" href="$deskflow-gui_8cpp.html" title=" " alt="" coords="268,324,418,363"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="185,113,92,135,54,149,30,166,14,194,8,221,13,247,30,274,45,287,68,297,129,315,200,327,271,337,265,337,199,332,127,320,66,302,42,291,26,278,9,249,3,221,9,192,26,163,51,145,90,130,188,109"/>
+<area shape="rect" id="Node000004" href="$MainWindow_8cpp.html" title=" " alt="" coords="697,331,877,356"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="184,113,135,127,92,146,77,158,69,171,67,185,75,202,91,220,113,236,175,264,254,287,345,304,440,318,534,327,699,339,694,340,534,332,439,323,344,310,253,292,173,269,111,240,87,224,70,205,62,186,64,169,73,154,89,142,134,122,188,110"/>
+<area shape="rect" id="Node000005" href="$Messages_8cpp.html" title=" " alt="" coords="84,172,250,196"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="249,121,184,173,180,169,253,117"/>
+<area shape="rect" id="Node000006" href="$ServerConnection_8h.html" title=" " alt="" coords="274,172,500,196"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="305,117,375,171,370,172,304,122"/>
+<area shape="rect" id="Node000009" href="$SettingsDialog_8cpp.html" title=" " alt="" coords="523,165,659,203"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="335,111,525,163,520,165,335,117"/>
+<area shape="rect" id="Node000007" href="$MainWindow_8h.html" title=" " alt="" coords="613,251,780,276"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="449,198,652,250,647,251,448,203"/>
+<area shape="rect" id="Node000008" href="$ServerConnection_8cpp.html" title=" " alt="" coords="267,251,507,276"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="389,210,389,252,385,250,385,214"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="631,280,418,328,417,323,626,280"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="722,283,776,331,771,330,720,288"/>
+<area shape="poly" id="edge12_Node000010_Node000007" title=" " alt="" coords="797,115,757,138,724,166,712,187,704,211,698,253,694,249,699,209,707,185,720,163,754,133,792,117"/>
+<area shape="rect" id="Node000011" href="$ClientConnection_8cpp.html" title=" " alt="" coords="733,172,969,196"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="853,123,853,173,849,170,849,127"/>
+<area shape="poly" id="edge15_Node000012_Node000004" title=" " alt="" coords="1058,203,810,333,809,328,1053,204"/>
+<area shape="poly" id="edge16_Node000012_Node000007" title=" " alt="" coords="1019,199,756,253,755,248,1014,200"/>
+<area shape="rect" id="Node000013" href="$CoreProcess_8cpp.html" title=" " alt="" coords="979,251,1190,276"/>
+<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="1091,210,1087,253,1083,249,1087,214"/>
+<area shape="poly" id="edge19_Node000014_Node000004" title=" " alt="" coords="1235,130,1238,166,1236,205,1225,244,1216,262,1204,278,1181,294,1149,307,1064,326,968,337,878,342,877,337,967,331,1063,320,1147,302,1178,289,1200,274,1212,259,1221,242,1230,204,1233,166,1231,134"/>
+<area shape="rect" id="Node000015" href="$StatusBar_8cpp.html" title=" " alt="" coords="1264,165,1390,203"/>
+<area shape="poly" id="edge20_Node000014_Node000015" title=" " alt="" coords="1262,125,1308,165,1302,163,1260,130"/>
+</map>
